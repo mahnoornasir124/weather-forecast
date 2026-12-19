@@ -1,0 +1,218 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Outfit', sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 25px;
+
+    background:
+        radial-gradient(circle at 15% 20%, #38206b 0%, transparent 35%),
+        radial-gradient(circle at 85% 80%, #153e63 0%, transparent 35%),
+        #080b18;
+
+    color: #ffffff;
+    overflow-x: hidden;
+}
+
+/* Main Heading */
+
+h1 {
+    font-size: clamp(35px, 5vw, 55px);
+    font-weight: 800;
+    letter-spacing: -2px;
+    margin-bottom: 35px;
+
+    background: linear-gradient(
+        90deg,
+        #ffffff,
+        #bda4ff,
+        #6ee7ff
+    );
+
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+
+    filter: drop-shadow(0 0 20px rgba(151, 111, 255, 0.3));
+}
+
+/* Main Weather Card */
+
+display {
+    width: 100%;
+    max-width: 470px;
+    padding: 38px;
+
+    background: rgba(255, 255, 255, 0.055);
+    backdrop-filter: blur(25px);
+    -webkit-backdrop-filter: blur(25px);
+
+    border: 1px solid rgba(255, 255, 255, 0.13);
+    border-radius: 28px;
+
+    box-shadow:
+        0 25px 70px rgba(0, 0, 0, 0.45),
+        inset 0 1px 1px rgba(255, 255, 255, 0.1);
+
+    font-size: 16px;
+    font-weight: 500;
+    color: #d5d8ed;
+
+    transition: 0.4s ease;
+}
+
+.display:hover {
+    transform: translateY(-6px);
+    border-color: rgba(158, 124, 255, 0.5);
+
+    box-shadow:
+        0 30px 80px rgba(0, 0, 0, 0.5),
+        0 0 30px rgba(133, 92, 255, 0.12);
+}
+
+/* City Input */
+
+input {
+    width: 100%;
+    margin-top: 16px;
+    padding: 17px 20px;
+
+    border: 1px solid rgba(255, 255, 255, 0.13);
+    border-radius: 15px;
+
+    background: rgba(5, 9, 25, 0.75);
+
+    color: white;
+    font-family: 'Outfit', sans-serif;
+    font-size: 15px;
+
+    outline: none;
+    transition: 0.3s ease;
+}
+
+input::placeholder {
+    color: #777d9a;
+}
+
+input:focus {
+    border-color: #9d78ff;
+    box-shadow: 0 0 18px rgba(157, 120, 255, 0.25);
+}
+
+/* Weather Result */
+
+.body {
+    margin-top: 25px;
+    padding: 25px 20px;
+
+    min-height: 120px;
+
+    border-radius: 20px;
+    background: linear-gradient(
+        135deg,
+        rgba(111, 82, 190, 0.16),
+        rgba(35, 135, 170, 0.10)
+    );
+
+    border: 1px solid rgba(255, 255, 255, 0.08);
+
+    transition: 0.3s ease;
+}
+
+.body:hover {
+    background: linear-gradient(
+        135deg,
+        rgba(111, 82, 190, 0.25),
+        rgba(35, 135, 170, 0.17)
+    );
+}
+
+#result {
+    color: #e4e8ff;
+    font-size: 16px;
+    line-height: 1.8;
+    font-weight: 400;
+    overflow-wrap: anywhere;
+}
+
+/* Responsive Design */
+
+@media (max-width: 500px) {
+
+    body {
+        padding: 18px;
+    }
+
+    h1 {
+        font-size: 35px;
+        text-align: center;
+    }
+
+    .display {
+        padding: 25px;
+        border-radius: 22px;
+    }
+
+    .body {
+        padding: 20px 15px;
+    }
+}#search {
+    padding: 14px 28px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #8b5cf6, #4f46e5);
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 20px rgba(139, 92, 246, 0.3);
+}
+
+#search:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 28px rgba(139, 92, 246, 0.6);
+    background: linear-gradient(135deg, #a78bfa, #6366f1);
+}
+
+#search:active {
+    transform: scale(0.96);
+}
+
+#search:focus-visible {
+    outline: 2px solid #c4b5fd;
+    outline-offset: 4px;
+}
+
+
+#search {
+    display: block;
+    margin: 20px auto;
+    padding: 14px 28px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #8b5cf6, #4f46e5);
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 20px rgba(139, 92, 246, 0.3);
+}
+
+#search:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 28px rgba(139, 92, 246, 0.6);
+}
